@@ -1,13 +1,67 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;line-height:1.6}</style>
-<title>Privacy Policy - Clips Uploader</title>
-<h1>Privacy Policy</h1>
-<p>Clips Uploader uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<h2>What the app accesses</h2>
-<p>With your permission, the app uploads videos from the folder you choose to your YouTube channel. If you turn on playlists, it also creates playlists with the visibility you choose and adds your uploaded videos to them.</p>
-<h2>What is stored</h2>
-<p>Your sign-in token, settings, upload history and logs are stored only on your computer. The developer runs no server and does not receive, sell or share your data. Videos go directly from your computer to YouTube.</p>
-<p>The app's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<h2>Removing your data</h2>
-<p>Signing out or using "Uninstall app" in Settings cancels the app's access; uninstalling also deletes the local data. You can also revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-<p>Contact: ikhalled32@gmail.com</p>
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clips Uploader — Privacy Policy</title>
+<style>
+body {
+    font-family: system-ui, sans-serif;
+    max-width: 46em;
+    margin: 2em auto;
+    padding: 0 1.2em;
+    line-height: 1.65;
+}
+h1, h2 { line-height: 1.25; }
+h2 { margin-top: 1.6em; }
+a { overflow-wrap: anywhere; }
+li { margin: .3em 0; }
+</style>
+</head>
+<body>
+
+<h1>Clips Uploader — Privacy Policy</h1>
+
+<p>Publisher: Marveluos (individual developer). Private, non-commercial friends beta. Revision: 2 January 2027.</p>
+
+<p>For questions, support or requests about your data, contact the publisher at <a href="mailto:ikhalled32@gmail.com">ikhalled32@gmail.com</a> or through your private beta invitation.</p>
+
+<h2>Google and YouTube</h2>
+
+<p>Clips Uploader uses YouTube API Services to upload gameplay clips from folders you select to your connected YouTube channel and, if enabled, manage per-game playlists. By using these features you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google processes your account and uploaded content according to its <a href="https://policies.google.com/privacy">Privacy Policy</a>.</p>
+
+<ul>
+<li><code>youtube.upload</code>: upload clips to your channel.</li>
+<li><code>youtube.readonly</code>: optional permission to display your channel name and confirm the upload destination.</li>
+<li><code>youtube</code>: requested when playlist management is enabled; used to find and create playlists, add uploaded clips, and check upload and privacy status before eligible local-file operations.</li>
+</ul>
+
+<p>Your videos, titles generated from file names, YouTube category, selected privacy setting, audience declaration and enabled playlist operations are sent directly to YouTube. The app receives video IDs, upload/privacy status, channel details and playlist metadata needed for its features. It does not send your videos, Google account data or OAuth tokens to the publisher's license server. The app does not sell Google user data, use it for advertising or use it for unrelated purposes.</p>
+
+<h2>Local processing and storage</h2>
+
+<p>The app reads clips in the folder you confirm and the names of running programs to determine whether to pause during gameplay. Audio processing occurs locally. The app may create temporary clips during audio processing and keeps local settings, upload and playlist records, channel details, recovery information and logs. Google sign-in credentials are protected using Windows DPAPI. The app never asks for your Google password. You control the source folder and local move/delete options; keep backups of important clips.</p>
+
+<h2>Licensing for private beta copies</h2>
+
+<p>Licensed builds, including the Store build, contact a license service hosted on Railway. On activation the service receives the entered license key; the server stores a hash of that key. License requests also include a cryptographic public key generated for this installation (not a hardware serial number), app version, and challenge/signature information. Renewals and release requests identify the license and device. The service stores license and device identifiers, status, plan, activation/last-check timestamps and audit records. It sees your IP address while handling requests and uses it for rate limiting. The application server does not log individual requests by default; the hosting provider may process additional infrastructure information. The license service is deployed in Railway’s US West region (California, United States); license data is therefore processed outside Saudi Arabia. Railway and its infrastructure providers may process service data in other locations. No Google account data, video files, hardware serial or computer name are sent to this license service.</p>
+
+<h2>Reports and diagnostics</h2>
+
+<p>For this beta no report server is configured and automatic diagnostics are disabled. If you prepare a problem report or feedback, it is kept locally rather than sent to the publisher by the app. If you choose to contact the publisher independently, the information you choose to share is used to respond to your request. Do not include passwords or private information in screenshots or support requests.</p>
+
+<h2>Retention, deletion and your choices</h2>
+
+<ul>
+<li>Local settings, upload records and clips remain under your control. Sign out removes the local Google token and cached channel details and attempts to revoke the Google authorization. You can also remove app access at <a href="https://myaccount.google.com/permissions">Google Account permissions</a>. Uploaded videos remain on YouTube until you remove them there.</li>
+
+<li>Use Release This Computer before uninstalling if you want to free the device slot. Releasing a device marks its activation as removed; it is not a complete deletion of server records. Expired licenses are not automatically purged in this version. Contact the publisher to request access, correction or deletion of records. The publisher will review the request, including records needed to administer licenses and applicable retention obligations. Encrypted backups may retain historical records until the backup is removed.</li>
+
+<li>Removing the Store app may remove package-local data, but some local data may remain in the user's app-data location. Do not manually delete shared data if you also use the EXE edition. Ask the publisher for help if you need to clear it safely.</li>
+</ul>
+
 <p><a href="index.html">Home</a></p>
+
+</body>
+</html>
